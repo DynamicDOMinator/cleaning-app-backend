@@ -1,0 +1,11 @@
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-07-29 01:42:02"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-07-29 01:42:02"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-07-29 01:42:02"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-07-29 01:42:02"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 01:42:33"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 01:42:33"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 01:57:35"}
+{"level":"warn","message":"403 - Access denied. Required roles: super_admin, admin, call_center, supervisor, employee - /api/v1/orders/6a4ab4b4467562d83c39c60b/status","timestamp":"2026-07-29 02:00:47"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 02:12:36"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 02:27:37"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-07-29 02:42:37"}

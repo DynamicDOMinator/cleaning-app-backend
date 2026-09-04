@@ -1,0 +1,31 @@
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-31 01:43:15"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-31 01:43:15"}
+{"level":"info","message":"🚀 Server running on port 5001 in development mode","timestamp":"2026-08-31 01:43:15"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5001/api/docs","timestamp":"2026-08-31 01:43:15"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 01:50:34"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 01:50:35"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [GEIIWcM_FM0lLbnuAAAF]","timestamp":"2026-08-31 02:03:50"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 02:05:37"}
+{"level":"info","message":"Socket disconnected: Ahmed elsayed — client namespace disconnect","timestamp":"2026-08-31 02:07:45"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [avL29DW2XEUc-vTbAAAH]","timestamp":"2026-08-31 02:11:30"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 02:20:37"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-31 02:28:31"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-31 02:28:31"}
+{"level":"info","message":"🚀 Server running on port 5001 in development mode","timestamp":"2026-08-31 02:28:31"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5001/api/docs","timestamp":"2026-08-31 02:28:31"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [JtuZjfUHnymJKUntAAAD]","timestamp":"2026-08-31 02:28:49"}
+{"level":"info","message":"Socket disconnected: Ahmed elsayed — client namespace disconnect","timestamp":"2026-08-31 02:34:34"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 02:35:46"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 02:35:46"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [aejFeSb4Rzx6S4dNAAAH]","timestamp":"2026-08-31 02:36:23"}
+{"level":"info","message":"Socket disconnected: Ahmed elsayed — client namespace disconnect","timestamp":"2026-08-31 02:36:29"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [NKDKwNT1R7MVla92AAAJ]","timestamp":"2026-08-31 02:37:46"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-31 02:50:46"}
+{"level":"info","message":"Socket disconnected: Ahmed elsayed — transport close","timestamp":"2026-08-31 02:53:59"}
+{"level":"warn","message":"401 - Invalid credentials - /api/v1/auth/login","timestamp":"2026-08-31 02:55:21"}
+{"level":"warn","message":"401 - Refresh token required - /api/v1/auth/refresh","timestamp":"2026-08-31 02:55:21"}
+{"level":"warn","message":"401 - Invalid credentials - /api/v1/auth/login","timestamp":"2026-08-31 02:55:26"}
+{"level":"warn","message":"401 - Refresh token required - /api/v1/auth/refresh","timestamp":"2026-08-31 02:55:26"}
+{"level":"warn","message":"401 - Invalid credentials - /api/v1/auth/login","timestamp":"2026-08-31 02:55:32"}
+{"level":"warn","message":"401 - Refresh token required - /api/v1/auth/refresh","timestamp":"2026-08-31 02:55:32"}
+{"level":"info","message":"Socket connected: Ahmed elsayed (customer) [Y2UjJc7-mqPPnz8gAAAL]","timestamp":"2026-08-31 02:56:06"}

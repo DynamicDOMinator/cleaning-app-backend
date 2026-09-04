@@ -1,0 +1,29 @@
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-02 00:32:40"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-02 00:32:40"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-08-02 00:32:40"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-08-02 00:32:40"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 00:42:01"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 00:42:01"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [1vz4qD7-SIa_nTs8AAAE]","timestamp":"2026-08-02 00:42:57"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 00:57:06"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 01:12:09"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 01:27:13"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 01:42:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 01:57:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 02:12:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 02:27:21"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 02:42:21"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 02:57:21"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 03:12:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 03:27:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 03:42:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 03:57:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 04:12:26"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 04:27:26"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 04:42:27"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 04:57:29"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-02 05:12:32"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-02 23:48:07"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-02 23:48:07"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-08-02 23:48:07"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-08-02 23:48:07"}

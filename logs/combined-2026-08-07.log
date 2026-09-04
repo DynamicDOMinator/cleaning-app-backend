@@ -1,0 +1,74 @@
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-07 00:01:07"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-07 00:01:07"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-08-07 00:01:07"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-08-07 00:01:07"}
+{"level":"warn","message":"401 - Token expired - /api/v1/orders?limit=5&sort=-createdAt","timestamp":"2026-08-07 00:01:11"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users?role=customer&limit=1","timestamp":"2026-08-07 00:01:11"}
+{"level":"warn","message":"401 - Token expired - /api/v1/orders?limit=5&sort=-createdAt","timestamp":"2026-08-07 00:01:11"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users?role=customer&limit=1","timestamp":"2026-08-07 00:01:11"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 00:09:14"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 00:09:14"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [_La3ajDphoPxtRc_AAAD]","timestamp":"2026-08-07 00:12:13"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-07 00:16:34"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-07 00:16:34"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-08-07 00:16:34"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-08-07 00:16:34"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [sfG6wnTZZfM6RiMqAAAB]","timestamp":"2026-08-07 00:16:50"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-07 00:17:50"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-07 00:18:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/services/6a47e6943da5fc5e1de94f17","timestamp":"2026-08-07 00:18:41"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 00:24:15"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 00:27:20"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [41o6QD2K9LcnXUV1AAAD]","timestamp":"2026-08-07 00:27:32"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 00:27:34"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [AWrepguIM93jI8jaAAAF]","timestamp":"2026-08-07 00:27:46"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 00:28:44"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [04sThY5c9kR21dacAAAH]","timestamp":"2026-08-07 00:28:44"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 00:28:50"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [5e-w2JTA_cAQKwfcAAAJ]","timestamp":"2026-08-07 00:29:10"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 00:34:05"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [Qa4YwhN-NkLEp6WQAAAL]","timestamp":"2026-08-07 00:34:05"}
+{"level":"warn","message":"422 - Validation failed - /api/v1/orders","timestamp":"2026-08-07 00:35:27"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 00:39:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 00:54:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 01:09:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 01:24:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 01:39:17"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 01:54:21"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 02:09:25"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 02:24:29"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 02:39:29"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 02:54:33"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — transport close","timestamp":"2026-08-07 03:03:50"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 03:09:33"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 03:24:33"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [_RHW8xU6UlTpyBZGAAAP]","timestamp":"2026-08-07 03:26:17"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — transport close","timestamp":"2026-08-07 03:27:29"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [qk-GZFsrK_4ohAzYAAAR]","timestamp":"2026-08-07 03:27:30"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 03:34:25"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [PA_ip2HKpNShSnTUAAAT]","timestamp":"2026-08-07 03:34:25"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 03:35:05"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [M-cAVscA3GvzJxXVAAAV]","timestamp":"2026-08-07 03:35:29"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 03:39:36"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 03:54:38"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 04:09:42"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 04:24:46"}
+{"level":"warn","message":"422 - Validation failed - /api/v1/orders","timestamp":"2026-08-07 04:25:04"}
+{"level":"warn","message":"401 - Token expired - /api/v1/employees","timestamp":"2026-08-07 04:27:45"}
+{"level":"warn","message":"401 - Token expired - /api/v1/employees","timestamp":"2026-08-07 04:27:45"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 04:36:17"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [u-l9htwHBqE2hMTqAAAX]","timestamp":"2026-08-07 04:36:17"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 04:36:18"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [uuT_wrYePGuwxiAtAAAZ]","timestamp":"2026-08-07 04:36:18"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 04:36:21"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [wABFicZvRVlP16qUAAAb]","timestamp":"2026-08-07 04:36:25"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [7OQKbJuJxvzMUqhNAAAd]","timestamp":"2026-08-07 04:39:26"}
+{"level":"warn","message":"401 - Token expired - /api/v1/users/addresses/list","timestamp":"2026-08-07 04:39:47"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — client namespace disconnect","timestamp":"2026-08-07 04:40:20"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [uyL-xa5q-2Fk-UvLAAAf]","timestamp":"2026-08-07 04:40:21"}
+{"level":"info","message":"Socket disconnected: ahmed elsayed — ping timeout","timestamp":"2026-08-07 04:40:46"}
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-08-07 04:50:20"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-08-07 04:50:20"}
+{"level":"info","message":"🚀 Server running on port 5000 in development mode","timestamp":"2026-08-07 04:50:20"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5000/api/docs","timestamp":"2026-08-07 04:50:20"}
+{"level":"info","message":"Socket connected: ahmed elsayed (customer) [eeDq3zdvMJdPgio8AAAB]","timestamp":"2026-08-07 04:50:31"}
