@@ -24,6 +24,8 @@ const run = async () => {
       basePrice: 1500,
       priceUnit: 'flat',
       isFeatured: true,
+      description: 'Daily home assistance for household chores, regular visits at a fixed time each month.',
+      descriptionAr: 'خدمة مساعدة منزلية يومية للأعمال والمهام المنزلية، زيارات منتظمة بوقت ثابت شهرياً.',
       cleaningTypes: [
         { key: 'daily_visit', label: 'Daily Visit (Fixed Time)', labelAr: 'زيارة يومية (وقت ثابت)', price: 1500, unit: 'flat' }
       ],
