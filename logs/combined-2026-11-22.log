@@ -1,0 +1,6 @@
+{"level":"info","message":"✅ MongoDB connected: localhost","timestamp":"2026-11-22 21:18:34"}
+{"level":"info","message":"✅ Socket.io initialized","timestamp":"2026-11-22 21:18:35"}
+{"level":"info","message":"🚀 Server running on port 5001 in development mode","timestamp":"2026-11-22 21:18:35"}
+{"level":"info","message":"📚 Swagger docs: http://localhost:5001/api/docs","timestamp":"2026-11-22 21:18:35"}
+{"level":"warn","message":"MongoDB disconnected. Attempting reconnect...","timestamp":"2026-11-22 21:58:57"}
+{"level":"warn","message":"MongoDB disconnected. Attempting reconnect...","timestamp":"2026-11-22 22:08:19"}

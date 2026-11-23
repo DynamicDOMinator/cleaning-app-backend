@@ -49,7 +49,7 @@ const serviceSchema = new mongoose.Schema(
 
     serviceType: {
       type: String,
-      enum: ['home_cleaning', 'furniture_cleaning', 'carpet_cleaning', 'curtain_cleaning', 'car_cleaning', 'laundry', 'daily_help'],
+      enum: ['home_cleaning', 'furniture_cleaning', 'carpet_cleaning', 'curtain_cleaning', 'car_cleaning', 'laundry', 'daily_help', 'contract_form'],
       required: true,
     },
 

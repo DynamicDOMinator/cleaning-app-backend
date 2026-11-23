@@ -15,14 +15,15 @@ const walletRoutes = require('./wallet.routes');
 const chatRoutes = require('./chat.routes');
 
 const packageRoutes = require('./package.routes');
-
 const reviewRoutes = require('./review.routes');
+const contractRoutes = require('./contract.routes');
 
 router.use('/auth', authRoutes);
 router.use('/orders', orderRoutes);
 router.use('/services', serviceRoutes);
 router.use('/packages', packageRoutes);
 router.use('/reviews', reviewRoutes);
+router.use('/contracts', contractRoutes);
 router.use('/users', userRoutes);
 router.use('/employees', employeeRoutes);
 router.use('/coupons', couponRoutes);

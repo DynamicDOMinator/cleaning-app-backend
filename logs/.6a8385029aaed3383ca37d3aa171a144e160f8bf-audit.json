@@ -6,34 +6,14 @@
     "auditLog": "logs/.6a8385029aaed3383ca37d3aa171a144e160f8bf-audit.json",
     "files": [
         {
-            "date": 1787433478709,
-            "name": "logs/combined-2026-08-23.log",
-            "hash": "4f4637654deb5e1fdeafbc746cd3dfb47f99becc6877c00a91fd79f4aa6165ea"
+            "date": 1795375114685,
+            "name": "logs/combined-2026-11-22.log",
+            "hash": "ede016744606d75e3dc5ab4501bc80e7a05b94e0691b2082e212d4bc009dee2b"
         },
         {
-            "date": 1787519236717,
-            "name": "logs/combined-2026-08-24.log",
-            "hash": "9203d7afda2639debcf8ecfd8c2ef082d91ca78a483e08e70d269c7a002bfb0b"
-        },
-        {
-            "date": 1787955726738,
-            "name": "logs/combined-2026-08-29.log",
-            "hash": "d3fcb1866b9c215c2d0d510c41560f832a34bd60ab7cbdc22637676229a1f513"
-        },
-        {
-            "date": 1788129795001,
-            "name": "logs/combined-2026-08-31.log",
-            "hash": "517c5fe44ce2abdc9952ce212b3c2008ee1455999af0a5d8f05b3b5e1e0c8b5a"
-        },
-        {
-            "date": 1788549633232,
-            "name": "logs/combined-2026-09-04.log",
-            "hash": "c71b9a0ced24314569fb5c312152cd266421b241cd8a099be9756dff40708701"
-        },
-        {
-            "date": 1788555944322,
-            "name": "logs/combined-2026-09-05.log",
-            "hash": "c4331c23f7e478f255ba686b29ce37a0b0d2e295bda2d48cbc07bc327470e0fd"
+            "date": 1795391170015,
+            "name": "logs/combined-2026-11-23.log",
+            "hash": "fd6096a6c0e9bfd34ce7964fed7e7852e85d77f231ec13636bb978cfd3100bbd"
         }
     ],
     "hashType": "sha256"

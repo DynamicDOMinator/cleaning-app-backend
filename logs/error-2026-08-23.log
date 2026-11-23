@@ -1,6 +1,0 @@
-{"level":"error","message":"Email send error:","timestamp":"2026-08-23 01:18:37"}
-{"level":"error","message":"Email send error:","timestamp":"2026-08-23 01:36:14"}
-{"http_code":401,"level":"error","message":"Cloudinary upload error: Unknown API key your_api_key","name":"Error","timestamp":"2026-08-23 04:24:11"}
-{"body":{},"level":"error","message":"500 - Unknown API key your_api_key - /api/v1/users/avatar - POST","timestamp":"2026-08-23 04:24:11","user":"6a8a245d2a9f2874051e4993"}
-{"http_code":401,"level":"error","message":"Cloudinary upload error: Unknown API key your_api_key","name":"Error","timestamp":"2026-08-23 04:26:18"}
-{"body":{},"level":"error","message":"500 - Unknown API key your_api_key - /api/v1/users/avatar - POST","timestamp":"2026-08-23 04:26:18","user":"6a8a245d2a9f2874051e4993"}
