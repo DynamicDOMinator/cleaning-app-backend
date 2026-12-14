@@ -6,14 +6,44 @@
     "auditLog": "logs/.6a8385029aaed3383ca37d3aa171a144e160f8bf-audit.json",
     "files": [
         {
-            "date": 1795375114685,
-            "name": "logs/combined-2026-11-22.log",
-            "hash": "ede016744606d75e3dc5ab4501bc80e7a05b94e0691b2082e212d4bc009dee2b"
+            "date": 1796076775291,
+            "name": "logs/combined-2026-12-01.log",
+            "hash": "ea887fbb1877c9e8bf6023c6ef840700f23bcc2fd2bd3b95ef4a54644900e844"
         },
         {
-            "date": 1795391170015,
-            "name": "logs/combined-2026-11-23.log",
-            "hash": "fd6096a6c0e9bfd34ce7964fed7e7852e85d77f231ec13636bb978cfd3100bbd"
+            "date": 1796163276903,
+            "name": "logs/combined-2026-12-02.log",
+            "hash": "06e2169100dda808b3ba2116bcc057782eda300d52e6dd156b8132753caa67d5"
+        },
+        {
+            "date": 1796249128293,
+            "name": "logs/combined-2026-12-03.log",
+            "hash": "31bf593527b4ec4ce1180df5433e9a02b6a3addf643703144465213deb30b21e"
+        },
+        {
+            "date": 1796335273429,
+            "name": "logs/combined-2026-12-04.log",
+            "hash": "59cfd2be9ee8abc188c2a11992d38b38e42b0213d38d46c58faf95cdfbfc145a"
+        },
+        {
+            "date": 1796422478348,
+            "name": "logs/combined-2026-12-05.log",
+            "hash": "45656c9cdbca13e0c30912db3a23856cc011daa8b5bd828bc78db043a38d72f7"
+        },
+        {
+            "date": 1796508703671,
+            "name": "logs/combined-2026-12-06.log",
+            "hash": "aa9005fcde0c2bf963be60620382ef54b08ef0ef478288a386afc10109fd7a84"
+        },
+        {
+            "date": 1796594828186,
+            "name": "logs/combined-2026-12-07.log",
+            "hash": "3a6da7a9b7e45b391d44422f1d3dc1f327496d6a9fb539876fca8f23935881ea"
+        },
+        {
+            "date": 1797212727690,
+            "name": "logs/combined-2026-12-14.log",
+            "hash": "d4fb1d24a17aca3886f1da8008461b4114cd404fb4f9261a6f83a67f47873bd8"
         }
     ],
     "hashType": "sha256"

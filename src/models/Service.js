@@ -98,6 +98,11 @@ const serviceSchema = new mongoose.Schema(
 
     // Tax
     taxPercent: { type: Number, default: 15 },
+
+    // Contact information (for contract_form / custom services)
+    contactPhone: { type: String, default: '' },
+    contactEmail: { type: String, default: '' },
+    contactWhatsapp: { type: String, default: '' },
   },
   { timestamps: true, toJSON: { virtuals: true } }
 );

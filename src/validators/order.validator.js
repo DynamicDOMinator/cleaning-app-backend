@@ -13,7 +13,7 @@ const createOrder = Joi.object({
   ).min(1).required(),
 
   address: Joi.string().required(),
-  scheduledDate: Joi.date().min('now').required(),
+  scheduledDate: Joi.date().required(),
   scheduledTime: Joi.string().allow('', null).optional(), // HH:MM or flexible format
   isSameDay: Joi.boolean().default(false),
 

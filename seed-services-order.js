@@ -2,6 +2,10 @@ require('dotenv').config();
 const mongoose = require('mongoose');
 const ServiceCategory = require('./src/models/ServiceCategory');
 const Service = require('./src/models/Service');
+const {
+  DEFAULT_GOV_CONTRACT_SERVICE_FIELDS,
+  DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS,
+} = require('./src/data/defaultSeeds');
 
 const seedOrderedServices = async () => {
   await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/cleaning');
@@ -220,7 +224,7 @@ const seedOrderedServices = async () => {
     },
     {
       name: 'Government Contracts',
-      nameAr: 'تعاقدات حكومية',
+      nameAr: 'التعاقدات الحكومية',
       slug: 'government-contracts-service',
       category: homeCat._id,
       serviceType: 'contract_form',
@@ -228,8 +232,10 @@ const seedOrderedServices = async () => {
       icon: 'business-outline',
       basePrice: 0,
       priceUnit: 'flat',
-      descriptionAr: 'حلول تنظيف وتطهير وصيانة متكاملة للوزارات والمصالح والهيئات الحكومية وفق كراسات الشروط والمناقصات الرسمية.',
+      descriptionAr: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.descriptionAr,
       description: 'Official cleaning and facility maintenance contracts for governmental entities.',
+      includedTasksAr: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.includedTasksAr,
+      pricingOptions: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.pricingOptions,
       isActive: true,
     },
     {
@@ -242,8 +248,10 @@ const seedOrderedServices = async () => {
       icon: 'business-outline',
       basePrice: 0,
       priceUnit: 'flat',
-      descriptionAr: 'عقود إدارة نظافة وصيانة وإدارة مرافق شاملة للكمبوندات السكنية والمنتجعات والمساحات المشتركة واللاندسكيب.',
+      descriptionAr: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.descriptionAr,
       description: 'Comprehensive cleaning and facility management contracts for residential compounds and resorts.',
+      includedTasksAr: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.includedTasksAr,
+      pricingOptions: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.pricingOptions,
       isActive: true,
     },
   ];

@@ -12,6 +12,12 @@ const { Wallet } = require('./src/models/Wallet');
 const Employee = require('./src/models/Employee');
 const Package = require('./src/models/Package');
 const Review = require('./src/models/Review');
+const {
+  DEFAULT_TERMS_AND_CONDITIONS,
+  DEFAULT_PRIVACY_POLICY,
+  DEFAULT_GOV_CONTRACT_SERVICE_FIELDS,
+  DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS,
+} = require('./src/data/defaultSeeds');
 
 const seed = async () => {
   await mongoose.connect(process.env.MONGODB_URI);
@@ -424,6 +430,38 @@ const seed = async () => {
         { key: 'home_pillowcase', label: 'Pillowcase', labelAr: 'كيس مخدة / خدادية', category: 'home_textiles', categoryAr: 'المنزل', price: 15, unit: 'per_piece' },
       ],
     },
+    {
+      category: homeCat._id,
+      name: 'Government Contracts',
+      nameAr: 'التعاقدات الحكومية',
+      slug: 'government-contracts-service',
+      serviceType: 'contract_form',
+      icon: 'business-outline',
+      basePrice: 0,
+      priceUnit: 'flat',
+      sortOrder: 12,
+      descriptionAr: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.descriptionAr,
+      description: 'Official cleaning and facility maintenance contracts for governmental entities.',
+      includedTasksAr: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.includedTasksAr,
+      pricingOptions: DEFAULT_GOV_CONTRACT_SERVICE_FIELDS.pricingOptions,
+      isActive: true,
+    },
+    {
+      category: homeCat._id,
+      name: 'Compound Contracts',
+      nameAr: 'تعاقدات كمبوندات',
+      slug: 'compound-contracts-service',
+      serviceType: 'contract_form',
+      icon: 'business-outline',
+      basePrice: 0,
+      priceUnit: 'flat',
+      sortOrder: 13,
+      descriptionAr: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.descriptionAr,
+      description: 'Comprehensive cleaning and facility management contracts for residential compounds and resorts.',
+      includedTasksAr: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.includedTasksAr,
+      pricingOptions: DEFAULT_COMPOUND_CONTRACT_SERVICE_FIELDS.pricingOptions,
+      isActive: true,
+    },
   ];
   for (const s of servicesData) {
     await Service.create(s);
@@ -560,6 +598,8 @@ const seed = async () => {
     { key: 'app_version_android', value: '1.0.0', type: 'string', group: 'app', label: 'Android App Version', isPublic: true },
     { key: 'app_version_ios', value: '1.0.0', type: 'string', group: 'app', label: 'iOS App Version', isPublic: true },
     { key: 'instapay_number', value: '01000000000', type: 'string', group: 'general', label: 'Instapay Number', labelAr: 'رقم انستا باي', isPublic: true },
+    { key: 'terms_and_conditions', value: DEFAULT_TERMS_AND_CONDITIONS, type: 'json', group: 'legal', label: 'Terms and Conditions', labelAr: 'سياسة وشروط وأحكام الاستخدام', isPublic: true },
+    { key: 'privacy_policy', value: DEFAULT_PRIVACY_POLICY, type: 'json', group: 'legal', label: 'Privacy Policy', labelAr: 'سياسة الخصوصية', isPublic: true },
   ];
 
   await Setting.insertMany(defaultSettings);
